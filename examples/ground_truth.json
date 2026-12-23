@@ -1,0 +1,160 @@
+[
+  {
+    "id": "01-clean",
+    "shop": "WARUNG BERKAH",
+    "note": "clean printed receipt, total correct",
+    "printed": 43000,
+    "items": [
+      {
+        "name": "Nasi Ayam",
+        "qty": 2,
+        "price": 15000
+      },
+      {
+        "name": "Es Teh",
+        "qty": 2,
+        "price": 5000
+      },
+      {
+        "name": "Kerupuk",
+        "qty": 1,
+        "price": 3000
+      }
+    ],
+    "true_sum": 43000
+  },
+  {
+    "id": "02-clean2",
+    "shop": "TOKO MAKMUR",
+    "note": "clean printed receipt, total correct",
+    "printed": 118500,
+    "items": [
+      {
+        "name": "Beras 5kg",
+        "qty": 1,
+        "price": 68000
+      },
+      {
+        "name": "Minyak 1L",
+        "qty": 1,
+        "price": 18500
+      },
+      {
+        "name": "Gula 1kg",
+        "qty": 2,
+        "price": 16000
+      }
+    ],
+    "true_sum": 118500
+  },
+  {
+    "id": "03-mismatch",
+    "shop": "WARUNG SARI",
+    "note": "DIFFICULT: printed total is Rp5.000 too high",
+    "printed": 33000,
+    "items": [
+      {
+        "name": "Mie Goreng",
+        "qty": 1,
+        "price": 12000
+      },
+      {
+        "name": "Kopi",
+        "qty": 1,
+        "price": 8000
+      },
+      {
+        "name": "Gorengan",
+        "qty": 4,
+        "price": 2000
+      }
+    ],
+    "true_sum": 28000
+  },
+  {
+    "id": "04-blurry",
+    "shop": "WARUNG BERKAH",
+    "note": "DIFFICULT: blurry photo, must not be trusted blindly",
+    "printed": 21000,
+    "items": [
+      {
+        "name": "Soto Ayam",
+        "qty": 1,
+        "price": 14000
+      },
+      {
+        "name": "Es Jeruk",
+        "qty": 1,
+        "price": 7000
+      }
+    ],
+    "true_sum": 21000
+  },
+  {
+    "id": "05-confusing",
+    "shop": "TOKO JAYA",
+    "note": "DIFFICULT: look-alike digits 1/7 and 0/8 in prices",
+    "printed": 61000,
+    "items": [
+      {
+        "name": "Sabun",
+        "qty": 3,
+        "price": 7000
+      },
+      {
+        "name": "Sampo",
+        "qty": 1,
+        "price": 18000
+      },
+      {
+        "name": "Tisu",
+        "qty": 2,
+        "price": 11000
+      }
+    ],
+    "true_sum": 61000
+  },
+  {
+    "id": "07-rotated",
+    "shop": "WARUNG MELATI",
+    "note": "DIFFICULT: photo rotated 8 degrees, low contrast",
+    "printed": 50000,
+    "items": [
+      {
+        "name": "Nasi Padang",
+        "qty": 1,
+        "price": 20000
+      },
+      {
+        "name": "Rendang",
+        "qty": 1,
+        "price": 25000
+      },
+      {
+        "name": "Es Teh",
+        "qty": 1,
+        "price": 5000
+      }
+    ],
+    "true_sum": 50000
+  },
+  {
+    "id": "06-no-total",
+    "shop": "WARUNG LESTARI",
+    "note": "DIFFICULT: receipt cropped, no printed total",
+    "printed": null,
+    "items": [
+      {
+        "name": "Bakso",
+        "qty": 2,
+        "price": 13000
+      },
+      {
+        "name": "Es Teh",
+        "qty": 2,
+        "price": 5000
+      }
+    ],
+    "true_sum": 36000
+  }
+]

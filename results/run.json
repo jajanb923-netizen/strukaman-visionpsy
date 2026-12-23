@@ -1,0 +1,403 @@
+{
+  "run_at_utc": "2026-12-23T03:12:17.036189+00:00",
+  "cases": [
+    {
+      "verdict": "ACCEPT",
+      "reason": "item sum matches printed total exactly",
+      "shop": "WARUNG BERKAH",
+      "items": [
+        {
+          "name": "Nasi Ayam",
+          "qty": 2,
+          "price": 15000,
+          "line_total": 30000
+        },
+        {
+          "name": "Es Teh",
+          "qty": 2,
+          "price": 5000,
+          "line_total": 10000
+        },
+        {
+          "name": "Kerupuk",
+          "qty": 1,
+          "price": 3000,
+          "line_total": 3000
+        }
+      ],
+      "computed_total": 43000,
+      "printed_total": 43000,
+      "difference": 0,
+      "blur_score": 4115.0,
+      "image": "/home/hatch/workspace/visionpsy-hackathon/app/examples/01-clean.png",
+      "model_raw": "{\n    \"shop\": \"WARUNG BERKAH\",\n    \"items\": [\n        {\n            \"name\": \"Nasi Ayam\",\n            \"qty\": 2,\n            \"price\": 15000\n        },\n        {\n            \"name\": \"Es Teh\",\n            \"qty\": 2,\n            \"price\": 5000\n        },\n        {\n            \"name\": \"Kerupuk\",\n            \"qty\": 1,\n            \"price\": 3000\n        }\n    ],\n    \"printed_total\": 43000,\n    \"unreadable\": false\n}",
+      "latency_s": 10.4,
+      "model": "qvac/VisionPsy2-850M-GGUF q4_k_m-imat + mmproj q8 (llama.cpp, local)",
+      "case": "01-clean",
+      "ground_truth": {
+        "id": "01-clean",
+        "shop": "WARUNG BERKAH",
+        "note": "clean printed receipt, total correct",
+        "printed": 43000,
+        "items": [
+          {
+            "name": "Nasi Ayam",
+            "qty": 2,
+            "price": 15000
+          },
+          {
+            "name": "Es Teh",
+            "qty": 2,
+            "price": 5000
+          },
+          {
+            "name": "Kerupuk",
+            "qty": 1,
+            "price": 3000
+          }
+        ],
+        "true_sum": 43000
+      },
+      "items_exact": true,
+      "printed_exact": true
+    },
+    {
+      "verdict": "ACCEPT",
+      "reason": "item sum matches printed total exactly",
+      "shop": "TOKO MAKMUR",
+      "items": [
+        {
+          "name": "Beras 5kg",
+          "qty": 1,
+          "price": 68000,
+          "line_total": 68000
+        },
+        {
+          "name": "Minyak 1L",
+          "qty": 1,
+          "price": 18500,
+          "line_total": 18500
+        },
+        {
+          "name": "Gula 1kg",
+          "qty": 2,
+          "price": 16000,
+          "line_total": 32000
+        }
+      ],
+      "computed_total": 118500,
+      "printed_total": 118500,
+      "difference": 0,
+      "blur_score": 4255.3,
+      "image": "/home/hatch/workspace/visionpsy-hackathon/app/examples/02-clean2.png",
+      "model_raw": "{\n    \"shop\": \"TOKO MAKMUR\",\n    \"items\": [\n        {\n            \"name\": \"Beras 5kg\",\n            \"qty\": 1,\n            \"price\": 68000\n        },\n        {\n            \"name\": \"Minyak 1L\",\n            \"qty\": 1,\n            \"price\": 18500\n        },\n        {\n            \"name\": \"Gula 1kg\",\n            \"qty\": 2,\n            \"price\": 16000\n        }\n    ],\n    \"printed_total\": 118500,\n    \"unreadable\": false\n}",
+      "latency_s": 10.65,
+      "model": "qvac/VisionPsy2-850M-GGUF q4_k_m-imat + mmproj q8 (llama.cpp, local)",
+      "case": "02-clean2",
+      "ground_truth": {
+        "id": "02-clean2",
+        "shop": "TOKO MAKMUR",
+        "note": "clean printed receipt, total correct",
+        "printed": 118500,
+        "items": [
+          {
+            "name": "Beras 5kg",
+            "qty": 1,
+            "price": 68000
+          },
+          {
+            "name": "Minyak 1L",
+            "qty": 1,
+            "price": 18500
+          },
+          {
+            "name": "Gula 1kg",
+            "qty": 2,
+            "price": 16000
+          }
+        ],
+        "true_sum": 118500
+      },
+      "items_exact": true,
+      "printed_exact": true
+    },
+    {
+      "verdict": "HUMAN_CONFIRM",
+      "reason": "printed total differs from item sum by Rp5,000",
+      "shop": "WARUNG SARI",
+      "items": [
+        {
+          "name": "Mie Goreng",
+          "qty": 1,
+          "price": 12000,
+          "line_total": 12000
+        },
+        {
+          "name": "Kopi",
+          "qty": 1,
+          "price": 8000,
+          "line_total": 8000
+        },
+        {
+          "name": "Gorengan",
+          "qty": 4,
+          "price": 2000,
+          "line_total": 8000
+        }
+      ],
+      "computed_total": 28000,
+      "printed_total": 33000,
+      "difference": 5000,
+      "blur_score": 4071.6,
+      "image": "/home/hatch/workspace/visionpsy-hackathon/app/examples/03-mismatch.png",
+      "model_raw": "{\n    \"shop\": \"WARUNG SARI\",\n    \"items\": [\n        {\n            \"name\": \"Mie Goreng\",\n            \"qty\": 1,\n            \"price\": 12000\n        },\n        {\n            \"name\": \"Kopi\",\n            \"qty\": 1,\n            \"price\": 8000\n        },\n        {\n            \"name\": \"Gorengan\",\n            \"qty\": 4,\n            \"price\": 2000\n        }\n    ],\n    \"printed_total\": 33000,\n    \"unreadable\": false\n}",
+      "latency_s": 9.99,
+      "model": "qvac/VisionPsy2-850M-GGUF q4_k_m-imat + mmproj q8 (llama.cpp, local)",
+      "case": "03-mismatch",
+      "ground_truth": {
+        "id": "03-mismatch",
+        "shop": "WARUNG SARI",
+        "note": "DIFFICULT: printed total is Rp5.000 too high",
+        "printed": 33000,
+        "items": [
+          {
+            "name": "Mie Goreng",
+            "qty": 1,
+            "price": 12000
+          },
+          {
+            "name": "Kopi",
+            "qty": 1,
+            "price": 8000
+          },
+          {
+            "name": "Gorengan",
+            "qty": 4,
+            "price": 2000
+          }
+        ],
+        "true_sum": 28000
+      },
+      "items_exact": true,
+      "printed_exact": true
+    },
+    {
+      "verdict": "NEED_RETAKE",
+      "reason": "image too blurry (edge variance 975.6 < 1500.0)",
+      "shop": "WARUNG BERKAH",
+      "items": [
+        {
+          "name": "Soto Ayan",
+          "qty": 1,
+          "price": 14000,
+          "line_total": 14000
+        },
+        {
+          "name": "Es Jeruk",
+          "qty": 1,
+          "price": 7000,
+          "line_total": 7000
+        }
+      ],
+      "computed_total": 21000,
+      "printed_total": 21000,
+      "difference": 0,
+      "blur_score": 975.6,
+      "image": "/home/hatch/workspace/visionpsy-hackathon/app/examples/04-blurry.png",
+      "model_raw": "{\n    \"shop\": \"WARUNG BERKAH\",\n    \"items\": [\n        {\n            \"name\": \"Soto Ayan\",\n            \"qty\": 1,\n            \"price\": 14000\n        },\n        {\n            \"name\": \"Es Jeruk\",\n            \"qty\": 1,\n            \"price\": 7000\n        }\n    ],\n    \"printed_total\": 21000,\n    \"unreadable\": false\n}",
+      "latency_s": 7.36,
+      "model": "qvac/VisionPsy2-850M-GGUF q4_k_m-imat + mmproj q8 (llama.cpp, local)",
+      "case": "04-blurry",
+      "ground_truth": {
+        "id": "04-blurry",
+        "shop": "WARUNG BERKAH",
+        "note": "DIFFICULT: blurry photo, must not be trusted blindly",
+        "printed": 21000,
+        "items": [
+          {
+            "name": "Soto Ayam",
+            "qty": 1,
+            "price": 14000
+          },
+          {
+            "name": "Es Jeruk",
+            "qty": 1,
+            "price": 7000
+          }
+        ],
+        "true_sum": 21000
+      },
+      "items_exact": false,
+      "printed_exact": true
+    },
+    {
+      "verdict": "ACCEPT",
+      "reason": "item sum matches printed total exactly",
+      "shop": "TOKO JAYA",
+      "items": [
+        {
+          "name": "Sabun",
+          "qty": 3,
+          "price": 7000,
+          "line_total": 21000
+        },
+        {
+          "name": "Sampo",
+          "qty": 1,
+          "price": 18000,
+          "line_total": 18000
+        },
+        {
+          "name": "Tisu",
+          "qty": 2,
+          "price": 11000,
+          "line_total": 22000
+        }
+      ],
+      "computed_total": 61000,
+      "printed_total": 61000,
+      "difference": 0,
+      "blur_score": 3904.6,
+      "image": "/home/hatch/workspace/visionpsy-hackathon/app/examples/05-confusing.png",
+      "model_raw": "{\n    \"shop\": \"TOKO JAYA\",\n    \"items\": [\n        {\"name\": \"Sabun\", \"qty\": 3, \"price\": 7000},\n        {\"name\": \"Sampo\", \"qty\": 1, \"price\": 18000},\n        {\"name\": \"Tisu\", \"qty\": 2, \"price\": 11000}\n    ],\n    \"printed_total\": 61000,\n    \"unreadable\": false\n}",
+      "latency_s": 7.69,
+      "model": "qvac/VisionPsy2-850M-GGUF q4_k_m-imat + mmproj q8 (llama.cpp, local)",
+      "case": "05-confusing",
+      "ground_truth": {
+        "id": "05-confusing",
+        "shop": "TOKO JAYA",
+        "note": "DIFFICULT: look-alike digits 1/7 and 0/8 in prices",
+        "printed": 61000,
+        "items": [
+          {
+            "name": "Sabun",
+            "qty": 3,
+            "price": 7000
+          },
+          {
+            "name": "Sampo",
+            "qty": 1,
+            "price": 18000
+          },
+          {
+            "name": "Tisu",
+            "qty": 2,
+            "price": 11000
+          }
+        ],
+        "true_sum": 61000
+      },
+      "items_exact": true,
+      "printed_exact": true
+    },
+    {
+      "verdict": "ACCEPT",
+      "reason": "item sum matches printed total exactly",
+      "shop": "WARUNG MELATI",
+      "items": [
+        {
+          "name": "Nasi Padang",
+          "qty": 1,
+          "price": 20000,
+          "line_total": 20000
+        },
+        {
+          "name": "Rendang",
+          "qty": 1,
+          "price": 25000,
+          "line_total": 25000
+        },
+        {
+          "name": "Es Teh",
+          "qty": 1,
+          "price": 5000,
+          "line_total": 5000
+        }
+      ],
+      "computed_total": 50000,
+      "printed_total": 50000,
+      "difference": 0,
+      "blur_score": 3319.1,
+      "image": "/home/hatch/workspace/visionpsy-hackathon/app/examples/07-rotated.png",
+      "model_raw": "{\n    \"shop\": \"WARUNG MELATI\",\n    \"items\": [\n        {\n            \"name\": \"Nasi Padang\",\n            \"qty\": 1,\n            \"price\": 20000\n        },\n        {\n            \"name\": \"Rendang\",\n            \"qty\": 1,\n            \"price\": 25000\n        },\n        {\n            \"name\": \"Es Teh\",\n            \"qty\": 1,\n            \"price\": 5000\n        }\n    ],\n    \"printed_total\": 50000,\n    \"unreadable\": false\n}",
+      "latency_s": 22.29,
+      "model": "qvac/VisionPsy2-850M-GGUF q4_k_m-imat + mmproj q8 (llama.cpp, local)",
+      "case": "07-rotated",
+      "ground_truth": {
+        "id": "07-rotated",
+        "shop": "WARUNG MELATI",
+        "note": "DIFFICULT: photo rotated 8 degrees, low contrast",
+        "printed": 50000,
+        "items": [
+          {
+            "name": "Nasi Padang",
+            "qty": 1,
+            "price": 20000
+          },
+          {
+            "name": "Rendang",
+            "qty": 1,
+            "price": 25000
+          },
+          {
+            "name": "Es Teh",
+            "qty": 1,
+            "price": 5000
+          }
+        ],
+        "true_sum": 50000
+      },
+      "items_exact": true,
+      "printed_exact": true
+    },
+    {
+      "verdict": "HUMAN_CONFIRM",
+      "reason": "printed total differs from item sum by Rp5,000",
+      "shop": "WARUNG LESTARI",
+      "items": [
+        {
+          "name": "Bakso",
+          "qty": 2,
+          "price": 13000,
+          "line_total": 26000
+        },
+        {
+          "name": "Es Teh",
+          "qty": 2,
+          "price": 5000,
+          "line_total": 10000
+        }
+      ],
+      "computed_total": 36000,
+      "printed_total": 41000,
+      "difference": 5000,
+      "blur_score": 3909.7,
+      "image": "/home/hatch/workspace/visionpsy-hackathon/app/examples/06-no-total.png",
+      "model_raw": "{\n    \"shop\": \"WARUNG LESTARI\",\n    \"items\": [\n        {\n            \"name\": \"Bakso\",\n            \"qty\": 2,\n            \"price\": 13000\n        },\n        {\n            \"name\": \"Es Teh\",\n            \"qty\": 2,\n            \"price\": 5000\n        }\n    ],\n    \"printed_total\": 41000,\n    \"unreadable\": false\n}",
+      "latency_s": 8.5,
+      "model": "qvac/VisionPsy2-850M-GGUF q4_k_m-imat + mmproj q8 (llama.cpp, local)",
+      "case": "06-no-total",
+      "ground_truth": {
+        "id": "06-no-total",
+        "shop": "WARUNG LESTARI",
+        "note": "DIFFICULT: receipt cropped, no printed total",
+        "printed": null,
+        "items": [
+          {
+            "name": "Bakso",
+            "qty": 2,
+            "price": 13000
+          },
+          {
+            "name": "Es Teh",
+            "qty": 2,
+            "price": 5000
+          }
+        ],
+        "true_sum": 36000
+      },
+      "items_exact": true,
+      "printed_exact": false
+    }
+  ]
+}
